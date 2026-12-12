@@ -6,7 +6,7 @@
  */
 (function () {
   'use strict';
-  var MEASUREMENT_ID = ''; // Set to G-XXXXXXXXXX after GA4 account creation.
+  var MEASUREMENT_ID = 'G-JVF815Q7HQ'; // GitHub Sites Analytics GA4 web stream.
   var SITE_ID = 'business-minor-career-pathways';
   var SITE_NAME = 'Business Minor Pathways';
   if (!/^G-[A-Z0-9]{6,}$/i.test(MEASUREMENT_ID)) return;
